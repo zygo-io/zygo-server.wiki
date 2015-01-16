@@ -1,0 +1,1 @@
+The routes config files are exactly the same in format as the zygo client [Route Objects](https://github.com/Bubblyworld/zygo/wiki/Routes-Object). The only difference is that routes config files are `json` files, whereas the client routes object is a `javascript` object.
