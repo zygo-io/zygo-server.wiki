@@ -1,1 +1,1 @@
-See [Component Modules](github.com/Bubblyworld/zygo/wiki/Component-Modules).
+See [Component Modules](https://www.github.com/Bubblyworld/zygo/wiki/Component-Modules).
