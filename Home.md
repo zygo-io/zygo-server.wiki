@@ -1,3 +1,7 @@
-Welcome to the zygo-server wiki!
+## Zygo Server
 
-See links on the right for API specifics.
+* Server Config - `zygo.json`
+* Routing Config - `routes.json`
+* Rendering - Components
+* Data Flow - Handlers
+* Zygo Server API
