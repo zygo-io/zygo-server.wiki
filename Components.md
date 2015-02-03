@@ -7,7 +7,7 @@ export default React.createClass({ ... }); //es6!
 
 [JSPM](https://github.com/jspm/jspm-cli) handles the loading of ES6 for you, so there is no reason not to start using it today! \\(^_^)/
 
-Components need data, and zygo abstracts this need out with [`handlers`](https://github.com/zygo-io/zygo-server/wiki/Handlers). Handlers are specified in the component's `statics` property:
+Components need data, and zygo abstracts this need out with [`handlers`](https://github.com/zygo-io/zygo-server/wiki/Handlers). Handlers are specified in the component's [`statics`](http://facebook.github.io/react/docs/component-specs.html#statics) property:
 
 ```javascript
 export default React.createClass({
