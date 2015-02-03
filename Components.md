@@ -1,0 +1,37 @@
+Zygo uses React components as its unit of routing. A component module must export as `default` a React component:
+
+```javascript
+module.exports.default = React.createClass({ ... }); //or:
+export default React.createClass({ ... }); //es6!
+```
+
+JSPM handles the loading of ES6 for you, so there is no reason not to start using it today! \(^_^)/
+Components need data, and zygo abstracts this out with `handlers`. Handlers are specified in the component's `statics` property:
+
+```javascript
+export default React.createClass({
+  statics: {
+    handler: './shared', //A handler that is shared between client and server
+    clientHandler: './client-only', //A handler that is run on the client only.
+    serverHandler: './server-only' //A handler that is run on the server only.
+  },
+  ...
+});
+```
+
+Only one handler is run for a given component at render time - `clientHandler` and `serverHandler` take precedence over `handler`. All handlers are loaded and run by JSPM, with the exception of `serverHandler` - it may happen that you need to use a node module in your server handler that isn't supported by JSPM. In that case, zygo will attempt to run the server handler as an node module if possible.
+
+As detailed [here](), handlers populate the global [context]() object. This is passed to your component's `render` function via `this.props`:
+
+```javascript
+export default React.createClass({
+  statics: {
+    handler: './my-handler'
+  },
+
+  render: function() {
+    //populated by my-handler
+    return <div> {this.props.handlerLoadedData} </div>;
+  }
+})
+```
