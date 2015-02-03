@@ -11,5 +11,5 @@
   * [Handlers](https://github.com/zygo-io/zygo-server/wiki/Handlers)
   * [Context](https://github.com/zygo-io/zygo-server/wiki/Context)
 * Server
-  * [API](https://github.com/zygo-io/zygo-server/wiki/)
+  * [API](https://github.com/zygo-io/zygo-server/wiki/Server-API)
   * [Middleware](https://github.com/zygo-io/zygo-server/wiki/Middleware)
