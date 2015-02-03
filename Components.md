@@ -5,8 +5,9 @@ module.exports.default = React.createClass({ ... }); //or:
 export default React.createClass({ ... }); //es6!
 ```
 
-[JSPM](https://github.com/jspm/jspm-cli) handles the loading of ES6 for you, so there is no reason not to start using it today! \(^_^)/
-Components need data, and zygo abstracts this out with `handlers`. Handlers are specified in the component's `statics` property:
+[JSPM](https://github.com/jspm/jspm-cli) handles the loading of ES6 for you, so there is no reason not to start using it today! \\(^_^)/
+
+Components need data, and zygo abstracts this need out with [`handlers`](https://github.com/zygo-io/zygo-server/wiki/Handlers). Handlers are specified in the component's `statics` property:
 
 ```javascript
 export default React.createClass({
@@ -21,7 +22,7 @@ export default React.createClass({
 
 Only one handler is run for a given component at render time - `clientHandler` and `serverHandler` take precedence over `handler`. All handlers are loaded and run by [JSPM](https://github.com/jspm/jspm-cli), with the exception of `serverHandler` - it may happen that you need to use a node module in your server handler that isn't supported by [JSPM](https://github.com/jspm/jspm-cli). In that case, zygo will attempt to run the server handler as an node module if possible.
 
-As detailed [here](), handlers populate the global [context]() object. This is passed to your component's `render` function via `this.props`:
+As detailed [here](https://github.com/zygo-io/zygo-server/wiki/Handlers), handlers populate the global [context](https://github.com/zygo-io/zygo-server/wiki/Context) object. This is passed to your component's `render` function via `this.props`:
 
 ```javascript
 export default React.createClass({
