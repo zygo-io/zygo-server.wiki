@@ -5,11 +5,11 @@
 * Routing Config
   * [`routes.json`](https://github.com/zygo-io/zygo-server/wiki/routes.json)
 * Rendering
-  * Components
-  * Template
+  * [Components](https://github.com/zygo-io/zygo-server/wiki/Components)
+  * [Page Template](https://github.com/zygo-io/zygo-server/wiki/Template)
 * Data Flow
-  * Handlers
-  * Context
+  * [Handlers](https://github.com/zygo-io/zygo-server/wiki/Handlers)
+  * [Context](https://github.com/zygo-io/zygo-server/wiki/Context)
 * Server
-  * API
-  * Middleware
+  * [API](https://github.com/zygo-io/zygo-server/wiki/)
+  * [Middleware](https://github.com/zygo-io/zygo-server/wiki/Middleware)
