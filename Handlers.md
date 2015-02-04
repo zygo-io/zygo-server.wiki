@@ -2,9 +2,7 @@ Handlers are the data buses for zygo. A handler module must export a `handler` f
 
 The `handler` function should either return nothing or an object containing a _redirect_ property. This will cause the router to redirect to the given path, useful if you wish to implement authentication at a base route level, for instance.
 
-Handler modules may also export both a `serialize` and `deserialize` function. Like the `handler` function, these take in the context object and mutate it. `serialize` is called by the zygo server before the context is pushed to the client. `deserialize` is then called by the client. This allows you to pass custom objects between the client and server as your data stores, as zygo pushes the context between them as JSON.
-
-To behave correctly, handlers should _only_ serialize data that they populate the context with themselves. An example handler:
+Handler modules may also export both a `serialize` and `deserialize` function. Like the `handler` function, these take in the context object and mutate it. `serialize` is called by the zygo server before the context is pushed to the client. `deserialize` is then called by the client. This allows you to pass custom objects between the client and server as your data stores, as after serialization is run, the server passes through the context as JSON.
 
 ```javascript
 import Store from './my-store';
