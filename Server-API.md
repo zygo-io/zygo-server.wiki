@@ -13,7 +13,7 @@ After initialisation, the following methods are exposed by the zygo-server insta
 Creates and returns a promise resolving to a simple http server listening on `config.port` if it is defined, else port 8080. Handlers can be added to the server via `server.use(function (req, res, next, zygo) { ... })` in the express style, with an added parameter to access the current zygo instance. These handlers are guaranteed to run before zygo does static file serving or routing.
 
 * `zygo.bundle()`
-Bundles your app into the `buildDir` specified in the `zygo.json`. Note that bundles are only pushed to the client if the `env`ironment is set to `production`.
+Bundles your app into the `buildDir` specified in the `zygo.json`. Note that bundles are only pushed to the client if the environment is set to `production`.
 
 * `zygo.unbundle()`
 Removes all bundle config and bundles, cleaning your `buildDir`.
