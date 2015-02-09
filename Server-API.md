@@ -1,4 +1,4 @@
-Create a new zygo-server instance by passing it the path to your `zygo.json` config file, and then initialising it. Note that the `zygo.initialise()` function returns a promise, resolving when it is finished.
+Create a new zygo-server instance by passing it the path to your `zygo.json` config file, and then initialising it. Note that the `zygo.initialise()` function returns a promise, resolving when it is finished. You can optionally set `zygo.debugMode` if you wish to see detailed error messages when things break.
 ```javascript
 import Zygo from 'zygo-server';
 
