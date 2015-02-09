@@ -1,4 +1,4 @@
-Create a new zygo-server instance by passing it the path to your `zygo.json` config file, and then initialising it. Note that the `zygo.initialise()` function returns a promise, resolving when it is finished. You can optionally set `zygo.debugMode` if you wish to see detailed error messages when things break.
+Create a new zygo-server instance by passing it the path to your `zygo.json` config file, and then initialising it. Note that the `zygo.initialise()` function returns a promise, resolving when it is finished.
 ```javascript
 import Zygo from 'zygo-server';
 
@@ -20,3 +20,6 @@ Removes all bundle config and bundles, cleaning your `buildDir`.
 
 * `zygo.route('route/path', headers, requestMethod)`  
 Matches the given path against the routes specified in the `routes.js`. If there is no match, the router falls back to the `default` route. The matched route's handlers are then run and the resolved component rendered onto the `config.template` if it was specified, else a default standard template. The function resolves to the rendered html.
+
+* `zygo.setDebug([mode = true])`  
+Sets debug mode, turning detailed error messages on and off.
