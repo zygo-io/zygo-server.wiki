@@ -3,7 +3,7 @@
 * Server Config
   * [`zygo.json`](https://github.com/zygo-io/zygo-server/wiki/zygo.json)
 * Routing Config
-  * [`routes.json`](https://github.com/zygo-io/zygo-server/wiki/routes.json)
+  * [`routes.js`](https://github.com/zygo-io/zygo-server/wiki/routes.js)
 * Rendering
   * [Components](https://github.com/zygo-io/zygo-server/wiki/Components)
   * [Page Template](https://github.com/zygo-io/zygo-server/wiki/Template)
