@@ -20,7 +20,7 @@ export default React.createClass({
 });
 ```
 
-Only one handler is run for a given component at render time - `clientHandler` and `serverHandler` take precedence over `handler`. All handlers are loaded and run by [JSPM](https://github.com/jspm/jspm-cli), with the exception of `serverHandler` - it may happen that you need to use a node module in your server handler that isn't supported by [JSPM](https://github.com/jspm/jspm-cli). In that case, zygo will attempt to run the server handler as an node module if possible.
+Only one handler is run for a given component at render time - `clientHandler` and `serverHandler` take precedence over `handler`. All handlers are loaded and run by [JSPM](https://github.com/jspm/jspm-cli). Note that this means in order to use core node modules in your server-side handlers, you will need to install them via jspm: `jspm install http fs path` for instance.
 
 As detailed [here](https://github.com/zygo-io/zygo-server/wiki/Handlers), handlers populate the global [context](https://github.com/zygo-io/zygo-server/wiki/Context) object. This is passed to your component's `render` function via `this.props`:
 
