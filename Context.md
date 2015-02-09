@@ -8,3 +8,5 @@ The global context object is the means by which data is passed around in zygo. I
 `context.currentRequest.headers`: The request headers.  
 `context.currentRequest.method`: The request method.
 - `context.loadingRequest` : Similar to `context.currentRequest`, but for a request in the process of being rendered. Handlers and components can use this to access the data of the request that is calling them.
+
+Properties specified in the `defaultContext` property of your `zygo.json` will also be set.
