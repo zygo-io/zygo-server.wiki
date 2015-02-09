@@ -1,4 +1,4 @@
-`routes.json` is the routing configuration file. Currently this is required by zygo - a 'CGI' mode based on directory structure is planned for the future. The structure is as follows:
+`routes.js` is the routing configuration file. Currently this is required by zygo - a 'CGI' mode based on directory structure is planned for the future. The structure is as follows:
 
 ```javascript
 export default {
