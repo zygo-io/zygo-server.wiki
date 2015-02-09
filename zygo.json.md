@@ -4,7 +4,7 @@
 Path to the project's `package.json`.
 
 - `routes`  
-Path to the project's `routes.json`, a routing configuration file. See routes.json.
+JSPM path to the project's `routes.js`, a routing configuration file. See routes.js.
 
 - `template` [template.hb]  
 Path to the project's `template.hb`, a handlebars page template. See template.hb. 
@@ -29,3 +29,6 @@ The directory zygo builds bundles into on `zygo.bundle()` call.
 
 - `defaultOptimization` [`tlo`]
 Bundling optimization function to use by default. Options are `tlo` for a three-layered bundling system, or `slo` for a single-bundle system. See issue51 for a discussion of this in SystemJS.
+
+- `defaultContext`
+A JSON object listing context options that are set by default. Useful as a shortcut for configuring components via context. See context.
